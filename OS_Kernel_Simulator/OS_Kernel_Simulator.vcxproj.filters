@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\models">
+      <UniqueIdentifier>{bde33386-21a5-4d90-a4af-eaaa3c225dc5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\model">
+      <UniqueIdentifier>{85ea50d2-0e7b-4bd8-b1f4-4023990202f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\core">
+      <UniqueIdentifier>{8d8701e6-a0ac-42d3-a51b-436760186467}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\core">
+      <UniqueIdentifier>{7e02134b-14b5-4cb7-b755-fe2306ca922c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\scheduling">
+      <UniqueIdentifier>{4a05273b-727a-4aba-b836-c4d617cef0de}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\scheduling">
+      <UniqueIdentifier>{a500a974-c7c7-4a38-a585-5be0b4c1db20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\memory">
+      <UniqueIdentifier>{1511814f-157b-4700-af05-203adf4e60b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\memory">
+      <UniqueIdentifier>{100bc8e7-91c8-4c97-b975-ace180d4364e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\utils">
+      <UniqueIdentifier>{f556e540-5ddd-41e7-bf1f-fe5703212b6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\utils">
+      <UniqueIdentifier>{73c82573-5423-42c8-bafa-223a8561c330}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="TCB.cpp">
+      <Filter>Source Files\model</Filter>
+    </ClCompile>
+    <ClCompile Include="PCB.cpp">
+      <Filter>Source Files\model</Filter>
+    </ClCompile>
+    <ClCompile Include="Kernel.cpp">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RoundRobin.cpp">
+      <Filter>Source Files\scheduling</Filter>
+    </ClCompile>
+    <ClCompile Include="SJF.cpp">
+      <Filter>Source Files\scheduling</Filter>
+    </ClCompile>
+    <ClCompile Include="Priority.h">
+      <Filter>Header Files\scheduling</Filter>
+    </ClCompile>
+    <ClCompile Include="Priority.cpp">
+      <Filter>Source Files\scheduling</Filter>
+    </ClCompile>
+    <ClCompile Include="MemoryManager.cpp">
+      <Filter>Source Files\memory</Filter>
+    </ClCompile>
+    <ClCompile Include="FIFOPolicy.cpp">
+      <Filter>Source Files\memory</Filter>
+    </ClCompile>
+    <ClCompile Include="LRUPolicy.h">
+      <Filter>Header Files\memory</Filter>
+    </ClCompile>
+    <ClCompile Include="LRUPolicy.cpp">
+      <Filter>Source Files\memory</Filter>
+    </ClCompile>
+    <ClCompile Include="MetricsCollector.cpp">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="FIFO.cpp">
+      <Filter>Source Files\scheduling</Filter>
+    </ClCompile>
+    <ClCompile Include="SRTF.cpp">
+      <Filter>Source Files\scheduling</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="TCB.h">
+      <Filter>Header Files\models</Filter>
+    </ClInclude>
+    <ClInclude Include="PCB.h">
+      <Filter>Header Files\models</Filter>
+    </ClInclude>
+    <ClInclude Include="Kernel.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="IScheduler.h">
+      <Filter>Header Files\scheduling</Filter>
+    </ClInclude>
+    <ClInclude Include="RoundRobin.h">
+      <Filter>Header Files\scheduling</Filter>
+    </ClInclude>
+    <ClInclude Include="SJF.h">
+      <Filter>Header Files\scheduling</Filter>
+    </ClInclude>
+    <ClInclude Include="Frame.h">
+      <Filter>Header Files\memory</Filter>
+    </ClInclude>
+    <ClInclude Include="MemoryManager.h">
+      <Filter>Header Files\memory</Filter>
+    </ClInclude>
+    <ClInclude Include="IPagePolicy.h">
+      <Filter>Header Files\memory</Filter>
+    </ClInclude>
+    <ClInclude Include="FIFOPolicy.h">
+      <Filter>Header Files\memory</Filter>
+    </ClInclude>
+    <ClInclude Include="MetricsCollector.h">
+      <Filter>Header Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="FIFO.h">
+      <Filter>Header Files\scheduling</Filter>
+    </ClInclude>
+    <ClInclude Include="SRTF.h">
+      <Filter>Header Files\scheduling</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
